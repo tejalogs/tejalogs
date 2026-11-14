@@ -12,13 +12,36 @@ Sai Teja (online as tejalogs) is an AI content strategist and growth marketer in
 
 ---
 
-I pair **strategy with engineering**. I don't just design the blueprint for digital growth — I build the engines that execute it.
+I pair **strategy with engineering**. I don't just design the blueprint for digital growth, I build the engines that execute it.
 
 Three things I do:
 
 - **AI Engine Optimisation (AEO / AIO)** — semantic data frameworks, `llms.txt`, Answer-First content structures, and citation infrastructure that make LLMs index your brand as the consensus answer
 - **Agentic workflows & automation** — orchestrating Claude Code, Apify, OpenClaw and bespoke systems into distribution pipelines that ship at builder pace
-- **Flutter software development** — native apps with smooth rendering and fluid animations. Behavioural-AI products on Flutter + Firebase + Gemini
+- **Android and Flutter apps** — designed, built and published on Google Play, including the store listing, privacy policy, Data safety form and release
+
+---
+
+## Apps on Google Play
+
+Three apps of my own. All three are new, so the install counts on their Play pages are small.
+
+| App | What it is |
+| :--- | :--- |
+| **[ava — Film Camera](https://play.google.com/store/apps/details?id=com.avya.camera)** | A camera where every photo is developed through a film engine: ten film stocks, 36-frame rolls, and clips of up to 15 seconds on supported phones. No account, no ads, no internet access. Kotlin, Jetpack Compose, CameraX and a GPU shader pipeline. |
+| **[Bloom: Animated Live Wallpaper](https://play.google.com/store/apps/details?id=app.bloom.wallpapers)** | 65 live wallpaper effects, each a real-time GPU shader, with controls for colour, motion and shape, saved presets and three battery modes. No ads, no account, no data collected. |
+| **[Second Look Relationship Diary](https://play.google.com/store/apps/details?id=com.trysecondlook.app)** · [site](https://www.trysecondlook.com) | A private journal for noticing patterns over time. Entries stay on the phone, encrypted, behind an app lock. An AI reading is optional, uses your own key, and is never a verdict. Flutter. |
+
+Want one built? [App development at The Social Algorithm](https://www.thesocialalgorithm.work/services/app-development).
+
+---
+
+## Open source
+
+| Project | What it does |
+| :--- | :--- |
+| **[Crux](https://github.com/tejalogs/crux)** · [site](https://tejalogs.github.io/crux/) | Every feed you follow in one calm place: isolated web profiles for X, Instagram, LinkedIn and Reddit, plus a native RSS reader. Android, AGPL-3.0, built on [Flare](https://github.com/DimensionDev/Flare). |
+| **[Writers' Room](https://github.com/tejalogs/writers-room)** | An agent skill for writing podcast scripts, blogs and social posts that hold people: hooks, open loops, narrative, SEO and AEO. Works with Claude Code, Codex, Cursor, Gemini CLI and Antigravity. MIT. |
 
 ---
 
@@ -28,12 +51,11 @@ What ChatGPT has sent our own site, with the limits stated: [AEO case study](htt
 
 ---
 
-## Currently building
+## Also building
 
 | Project | What it does |
 | :--- | :--- |
-| **[The Social Algorithm](https://www.thesocialalgorithm.work)** | Growth marketing agency in India — SEO, AEO, ads, websites and content. [What it is](https://www.thesocialalgorithm.work/the-social-algorithm) |
-| **[Second Look](https://www.trysecondlook.com)** · [📱 Play Store](https://play.google.com/store/apps/details?id=com.trysecondlook.app) | AI-powered behavioural prediction engine that maps relationship patterns |
+| **[The Social Algorithm](https://www.thesocialalgorithm.work)** | Growth marketing agency in India: SEO, AEO, ads, websites, apps and content. [What it is](https://www.thesocialalgorithm.work/the-social-algorithm) |
 | **[aajkameal](https://aajkameal.com)** | Food preference AI that learns your taste over time |
 | **[Retro Games](https://www.retrogames.win/)** | Classic web arcade, zero friction |
 
@@ -41,7 +63,7 @@ What ChatGPT has sent our own site, with the limits stated: [AEO case study](htt
 
 ## Stack
 
-`Claude Code` · `Apify` · `OpenClaw` · `Flutter` · `Firebase` · `Gemini` · `FastAPI` · `Playwright` · `TypeScript` · `Python`
+`Claude Code` · `Apify` · `OpenClaw` · `Kotlin` · `Jetpack Compose` · `CameraX` · `Flutter` · `Firebase` · `Gemini` · `FastAPI` · `Playwright` · `TypeScript` · `Python`
 
 ---
 
@@ -64,4 +86,4 @@ What ChatGPT has sent our own site, with the limits stated: [AEO case study](htt
 
 ---
 
-> Available for AEO audits, agentic workflow builds, and Flutter products through **[The Social Algorithm](https://www.thesocialalgorithm.work)**.
+> Available for AEO audits, agentic workflow builds, Android and Flutter apps, and websites through **[The Social Algorithm](https://www.thesocialalgorithm.work)**.
