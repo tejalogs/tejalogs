@@ -28,9 +28,9 @@ Three apps of my own. All three are new, so the install counts on their Play pag
 
 | App | What it is |
 | :--- | :--- |
-| **[ava — Film Camera](https://play.google.com/store/apps/details?id=com.avya.camera)** | A camera where every photo is developed through a film engine: ten film stocks, 36-frame rolls, and clips of up to 15 seconds on supported phones. No account, no ads, no internet access. Kotlin, Jetpack Compose, CameraX and a GPU shader pipeline. |
-| **[Bloom: Animated Live Wallpaper](https://play.google.com/store/apps/details?id=app.bloom.wallpapers)** | 65 live wallpaper effects, each a real-time GPU shader, with controls for colour, motion and shape, saved presets and three battery modes. No ads, no account, no data collected. |
-| **[Second Look Relationship Diary](https://play.google.com/store/apps/details?id=com.trysecondlook.app)** · [site](https://www.trysecondlook.com) | A private journal for noticing patterns over time. Entries stay on the phone, encrypted, behind an app lock. An AI reading is optional, uses your own key, and is never a verdict. Flutter. |
+| **[ava: Film Camera & Retro Cam](https://play.google.com/store/apps/details?id=com.avya.camera)** · [page](https://tejalogs.github.io/ava/) | A camera where every photo is developed through a film engine: ten film stocks, 36-frame rolls, and clips of up to 15 seconds on supported phones. No account, no ads, no internet access. Kotlin, Jetpack Compose, CameraX and a GPU shader pipeline. |
+| **[Bloom: Animated Live Wallpaper](https://play.google.com/store/apps/details?id=app.bloom.wallpapers)** · [page](https://tejalogs.github.io/bloom/) | 65 live wallpaper effects, each a real-time GPU shader, with controls for colour, motion and shape, saved presets and three battery modes. No ads, no account, no data collected. |
+| **[Second Look Relationship Diary](https://play.google.com/store/apps/details?id=com.trysecondlook.app)** · [site](https://www.trysecondlook.com) | A private relationship diary. Notes are saved encrypted on the phone, with no account. AI replies and findings use your own Gemini, OpenAI or Anthropic key. What the AI needs, including the name of the person you write about, goes straight to that provider. Not therapy, never a verdict. Flutter. |
 
 Want one built? [App development at The Social Algorithm](https://www.thesocialalgorithm.work/services/app-development).
 
